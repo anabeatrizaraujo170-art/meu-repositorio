@@ -1,0 +1,277 @@
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+  width: 300px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 28px;
+
+  align-self: start;
+
+  position: sticky;
+  top: 30px;
+}
+
+
+/* ==========================================
+   NEWSLETTER
+========================================== */
+
+.newsletter {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 20px;
+
+  background: #1a1a1a;
+
+  border: 1px solid #292929;
+
+  border-radius: 12px;
+}
+
+.newsletter h3 {
+  margin: 0 0 8px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+
+  font-weight: 700;
+}
+
+.newsletter p {
+  margin: 0 0 16px;
+
+  color: #999999;
+
+  font-size: 12px;
+
+  line-height: 1.5;
+}
+
+.newsletter input {
+  width: 100%;
+
+  height: 38px;
+
+  box-sizing: border-box;
+
+  padding: 0 12px;
+
+  margin-bottom: 8px;
+
+  background: #222222;
+
+  border: 1px solid #363636;
+
+  border-radius: 5px;
+
+  color: #ffffff;
+
+  outline: none;
+}
+
+.newsletter input::placeholder {
+  color: #777777;
+}
+
+.newsletter input:focus {
+  border-color: #7468ff;
+}
+
+.newsletter button {
+  width: 100%;
+
+  height: 34px;
+
+  border: none;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    90deg,
+    #9a8cff,
+    #6258e8
+  );
+
+  color: #ffffff;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.newsletter button:hover {
+  transform: translateY(-2px);
+
+  filter: brightness(1.1);
+}
+
+
+/* ==========================================
+   CATEGORIAS
+========================================== */
+
+.categories {
+  width: 100%;
+}
+
+.categories h4 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+}
+
+.category {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+}
+
+.category > span:first-child {
+  color: #aaaaaa;
+
+  font-size: 12px;
+}
+
+.category > span:last-child {
+  min-width: 20px;
+
+  height: 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 0 5px;
+
+  box-sizing: border-box;
+
+  background: #292929;
+
+  border-radius: 5px;
+
+  color: #aaaaaa;
+
+  font-size: 9px;
+}
+
+
+/* ==========================================
+   AUTOR
+========================================== */
+
+.author {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 18px;
+
+  background: #101010;
+
+  border: 1px solid #292929;
+
+  border-radius: 12px;
+}
+
+.author-top {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 14px;
+}
+
+.avatar {
+  width: 36px;
+
+  height: 36px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #1c1c1c;
+
+  border: 1px solid #363636;
+
+  color: #aaaaaa;
+
+  font-size: 9px;
+
+  font-weight: 700;
+}
+
+.author strong {
+  display: block;
+
+  color: #ffffff;
+
+  font-size: 11px;
+}
+
+.author small {
+  display: block;
+
+  margin-top: 3px;
+
+  color: #777777;
+
+  font-size: 9px;
+}
+
+.author p {
+  margin: 0;
+
+  color: #777777;
+
+  font-size: 10px;
+
+  line-height: 1.6;
+}
+
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media (max-width: 850px) {
+
+  .sidebar {
+    width: 100%;
+
+    position: static;
+  }
+
+}
